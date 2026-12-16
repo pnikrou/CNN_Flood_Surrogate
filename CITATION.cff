@@ -10,6 +10,7 @@ authors:
     given-names: Sagy
     affiliation: University of Alabama
     email: sagy.cohen@ua.edu
+    orcid: "https://orcid.org/0000-0002-3354-2864"
   - family-names: Seyvani
     given-names: Sadra
     affiliation: University of Alabama
@@ -25,6 +26,7 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0002-4330-1001"
     - family-names: Cohen
       given-names: Sagy
+      orcid: "https://orcid.org/0000-0002-3354-2864"
     - family-names: Seyvani
       given-names: Sadra
       orcid: "https://orcid.org/0009-0001-1256-7579"
