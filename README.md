@@ -3,7 +3,7 @@
 Training code and trained model for the convolutional neural network (CNN)
 described in:
 
-> Nikrou, P. and Cohen, S. A CNN Surrogate for Rapid Flood Inundation
+> Nikrou, P., Cohen, S. and Seyvani, S. A CNN Surrogate for Rapid Flood Inundation
 > Mapping: Transferability, Flood Dynamics, and Computational Efficiency
 > (manuscript submitted).
 

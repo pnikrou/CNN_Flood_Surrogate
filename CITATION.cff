@@ -8,6 +8,11 @@ authors:
   - family-names: Cohen
     given-names: Sagy
     affiliation: University of Alabama
+    email: sagy.cohen@ua.edu
+  - family-names: Seyvani
+    given-names: Sadra
+    affiliation: University of Alabama
+    email: sseyvani@crimson.ua.edu
 license: MIT
 references:
   - type: dataset
