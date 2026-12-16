@@ -104,8 +104,3 @@ record:
 
 Please also cite the paper once it is published. The "Cite this repository"
 button on this page gives the same reference.
-
-## License
-
-The code is released under the MIT License (see `LICENSE`). The data on
-Zenodo are released under CC BY 4.0.
