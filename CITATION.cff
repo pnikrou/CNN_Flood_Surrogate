@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "CNN flood-inundation surrogate: training code and trained model"
+authors:
+  - family-names: Nikrou
+    given-names: Parvaneh
+    affiliation: University of Alabama
+  - family-names: Cohen
+    given-names: Sagy
+    affiliation: University of Alabama
+license: MIT
+references:
+  - type: dataset
+    title: "Training and test data and trained model for: A CNN Surrogate for Rapid Flood Inundation Mapping: Transferability, Flood Dynamics, and Computational Efficiency"
+    doi: 10.5281/zenodo.25255238
