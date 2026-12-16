@@ -1,5 +1,7 @@
 # CNN flood-inundation surrogate
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25255238.svg)](https://doi.org/10.5281/zenodo.25255238)
+
 Training code and trained model for the convolutional neural network (CNN)
 described in:
 
@@ -14,7 +16,7 @@ LISFLOOD-FP simulations for 20 river reaches in the United States.
 
 ## Data
 
-The training and test data are on Zenodo:
+All data for this work are on Zenodo:
 **https://doi.org/10.5281/zenodo.25255238**
 
 The Zenodo record holds:
@@ -89,6 +91,19 @@ was trained on four NVIDIA A100 GPUs.
 
 The validation reaches are case01, case09 and case11. They are set in
 `VAL_CASE_LIST` in `cnn_model.py`.
+
+## How to cite
+
+If you use this code, the trained model or the data, please cite the Zenodo
+record:
+
+> Nikrou, P., Cohen, S. and Seyvani, S. (2026). Training and test data and
+> trained model for: A CNN Surrogate for Rapid Flood Inundation Mapping:
+> Transferability, Flood Dynamics, and Computational Efficiency. Zenodo.
+> https://doi.org/10.5281/zenodo.25255238
+
+Please also cite the paper once it is published. The "Cite this repository"
+button on this page gives the same reference.
 
 ## License
 
