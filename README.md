@@ -102,5 +102,4 @@ record:
 > Transferability, Flood Dynamics, and Computational Efficiency. Zenodo.
 > https://doi.org/10.5281/zenodo.25255238
 
-Please also cite the paper once it is published. The "Cite this repository"
-button on this page gives the same reference.
+Please also cite the paper once it is published.
