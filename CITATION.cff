@@ -1,10 +1,11 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite it as below."
+message: "If you use this code or the trained model, please cite the dataset below."
 title: "CNN flood-inundation surrogate: training code and trained model"
 authors:
   - family-names: Nikrou
     given-names: Parvaneh
     affiliation: University of Alabama
+    orcid: "https://orcid.org/0000-0002-4330-1001"
   - family-names: Cohen
     given-names: Sagy
     affiliation: University of Alabama
@@ -13,8 +14,21 @@ authors:
     given-names: Sadra
     affiliation: University of Alabama
     email: sseyvani@crimson.ua.edu
+    orcid: "https://orcid.org/0009-0001-1256-7579"
 license: MIT
-references:
-  - type: dataset
-    title: "Training and test data and trained model for: A CNN Surrogate for Rapid Flood Inundation Mapping: Transferability, Flood Dynamics, and Computational Efficiency"
-    doi: 10.5281/zenodo.25255238
+preferred-citation:
+  type: dataset
+  title: "Training and test data and trained model for: A CNN Surrogate for Rapid Flood Inundation Mapping: Transferability, Flood Dynamics, and Computational Efficiency"
+  authors:
+    - family-names: Nikrou
+      given-names: Parvaneh
+      orcid: "https://orcid.org/0000-0002-4330-1001"
+    - family-names: Cohen
+      given-names: Sagy
+    - family-names: Seyvani
+      given-names: Sadra
+      orcid: "https://orcid.org/0009-0001-1256-7579"
+  doi: 10.5281/zenodo.25255238
+  publisher:
+    name: Zenodo
+  year: 2026
